@@ -1,0 +1,25 @@
+theme = "catppuccin_mocha"
+
+[editor]
+line-number = "absolute"
+middle-click-paste = false
+mouse = true
+auto-completion = true
+path-completion = true
+color-modes = true
+
+[editor.cursor-shape]
+normal = "block"
+select = "underline"
+insert = "bar"
+
+[editor.statusline]
+left = ["mode", "file-name", "file-modification-indicator"]
+right = ["diagnostics", "read-only-indicator", "position"]
+
+[keys.normal]
+"G" = "goto_file_end"
+
+[keys.insert]
+"C-right" = "move_next_word_end"
+"C-left" = "move_prev_word_start"

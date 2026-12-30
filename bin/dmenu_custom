@@ -1,0 +1,18 @@
+#!/bin/bash
+
+dmenu_command="$1"
+
+font="JetBrainsMono Nerd Font 14"
+prompt=""
+
+source "$HOME/.config/theme_changer/dmenu/dmenu.sh"
+
+$dmenu_command \
+    -p "$prompt" \
+    -b \
+    -i \
+    -fn "$font" \
+    -nb "$dmenu_background" \
+    -sb "$dmenu_selection_background" \
+    -nf "$dmenu_foreground" \
+    -sf "$dmenu_selection_foreground"

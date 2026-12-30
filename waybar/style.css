@@ -1,0 +1,41 @@
+@import "colors.css";
+
+* {
+	font-family: "JetBrainsMono Nerd Font";
+	font-size: 22px;
+	border: none;
+}
+
+.icon {
+	color: @highlight_text;
+}
+
+window#waybar {
+	background: @main-bg-color;
+	color: @main-text;
+}
+
+#workspaces button {
+	background: @main-bg-color;
+	color: @main-text;
+	border-radius: 0;
+}
+
+#workspaces button.active {
+	background: @highlight-bg-color;
+	border-bottom: 3px solid @highlight-text;
+}
+
+#workspaces button.empty {
+	background: @main-bg-color;
+	color: @muted;
+	border-radius: 0;
+}
+
+.modules-left {
+	margin-left: 10px;
+}
+
+.modules-right {
+	margin-right: 10px;
+}

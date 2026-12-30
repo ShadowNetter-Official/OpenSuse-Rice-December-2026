@@ -1,0 +1,24 @@
+[global]
+font = Monospace 20
+scale = 1
+width = 500
+height = (0, 100)
+frame_color = "#ebbcba"
+separator_color = frame
+highlight = "#ebbcba"
+
+[urgency_low]
+background = "#26233a"
+foreground = "#e0def4"
+script = $HOME/.config/dunst/sound.sh
+
+[urgency_normal]
+background = "#26233a"
+foreground = "#e0def4"
+script = $HOME/.config/dunst/sound.sh
+
+[urgency_critical]
+background = "#26233a"
+foreground = "#e0def4"
+frame_color = "#eb6f92"
+script = $HOME/.config/dunst/sound.sh

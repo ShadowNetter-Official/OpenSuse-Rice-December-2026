@@ -1,0 +1,115 @@
+{
+	"height": 42,
+	"width": 1920,
+
+	"spacing": 8,
+
+	"modules-left": [
+		"niri/workspaces",
+		"custom/sep",
+		"niri/window",
+    "custom/sep",
+    "mpd"
+	],
+
+	"modules-center": [
+  ],
+
+	"modules-right": [
+		"custom/niri_columns",
+		"custom/sep",
+		"wireplumber",
+		"custom/sep",
+		"disk",
+		"custom/sep",
+		"battery",
+		"custom/sep",
+		"memory",
+		"custom/sep",
+		"cpu",
+		"custom/sep",
+		"network",
+		"custom/sep",
+		"clock"
+	],
+
+	"custom/sep": {
+		"format": "<span color=\"#5b6078\">|</span>",
+		"interval": "once",
+		"tooltip": false
+	},
+
+	"custom/niri_columns": {
+		"format": "{text} ",
+		"interval": 1,
+		"exec": "source $HOME/bin/nerd_font_helper/i_all.sh && niri_columns_icon=i_md_numeric_$(niri_get_columns)_box; echo ${!niri_columns_icon}"
+	},
+	
+	"niri/workspaces": {
+		"format":"{icon}",
+		"format-window-separator": "",
+		
+		"format-icons": {
+			"active": "",
+			"default": ""
+		}
+	},
+
+	"niri/window": {
+		"format": "{title}",
+		"tooltip": false
+	},
+	
+	"clock": {
+		"format": "{:%H:%M}",
+		"format-alt": "{:%d-%m-%Y}",
+		"tooltip": false
+	},
+	
+	"cpu": {
+		"format": "<span color=\"#89b4fa\"></span> {usage}%"
+	},
+	
+	"memory": {
+		"format": "<span color=\"#89b4fa\"></span> {percentage}%" 
+	},
+
+	"battery": {
+		"format": "<span color=\"#89b4fa\">{icon}</span> {capacity}%",
+		"format-full": "<span color=\"#89b4fa\">󱟢</span> {capacity}%",
+		"format-charging": "<span color=\"#89b4fa\">󰂄</span> {capacity}%",
+		"format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂"],
+
+		"bat": "BAT0",
+		"full-at": 97
+	},
+
+	"disk": {
+		"format": "<span color=\"#89b4fa\"></span> {percentage_used}%"
+	},
+
+	"wireplumber": {
+		"format": "<span color=\"#89b4fa\">󰕾</span> {volume}%",
+		"format-muted": "<span color=\"#5b6078\">󰸈</span>",
+		"on-click": "pamixer -t",
+		"tooltip": false
+	},
+
+	"network": {
+		"interface": "enp0s3",
+
+		"format-wifi": "<span color=\"#89b4fa\">󰤨</span> {essid}",
+		"format-ethernet": "<span color=\"#89b4fa\">󰈀</span> ethernet",
+		"format-disconnected": "<span color=\"#5b6078\">󰤮 disconnected</span>",
+
+		"tooltip": false
+	},
+        "mpd": {
+            "format": "<span color=\"#89b4fa\"></span> {title} ({artist})",
+            "format-stopped": "<span color=\"#5b6078\">󰝛 </span>",
+            "format-paused": "<span color=\"#89b4fa\"></span> {title} ({artist})",
+            "format-disconnected": "<span color=\"#eed49f\"> MPD disconnected</span>",
+
+            "on-click": "mpc toggle"
+        }
+}

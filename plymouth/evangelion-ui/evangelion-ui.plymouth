@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=evangelion-ui
+Description=Neon Genesis Evangelion UI
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/evangelion-ui
+ScriptFile=/usr/share/plymouth/themes/evangelion-ui/evangelion-ui.script

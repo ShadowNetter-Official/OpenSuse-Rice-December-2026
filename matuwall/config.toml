@@ -1,0 +1,49 @@
+[general]
+directory = "~/wallpapers/"
+recursive = false
+list = ""
+backend = "command"
+
+[backend.command]
+apply = "awww img --transition-type wipe {path}"
+
+[window]
+preview = false
+close_on_focus_loss = true
+close_on_apply = true
+position = "center"
+background = "none"
+margin = 34
+edge_margin = 24
+radius = 0
+
+[input]
+mouse = true
+
+[animation]
+navigation_ms = 410
+zoom_percent = 0
+
+[grid]
+columns = 5
+spacing = 5
+radius = 0
+border_width = 3
+visible_rows = 1
+carousel = true
+edge = "fade"
+sort = "name"
+
+[thumbnail]
+width = 300
+height = 169
+
+[colors]
+tile = "#ffffff"
+border = "#000000"
+
+[hooks]
+on_apply = [
+  "/home/void/.config/matuwall/apply.sh {path}"
+]
+
