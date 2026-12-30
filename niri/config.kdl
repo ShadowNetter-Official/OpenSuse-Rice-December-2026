@@ -10,6 +10,12 @@ cursor {
     xcursor-size 24
 }
 
+gestures {
+    hot-corners {
+        off
+    }
+}
+
 input {
     keyboard {
         xkb {
@@ -144,15 +150,19 @@ animations {
 
 // Niri config Window Rules: https://niri-wm.github.io/niri/Configuration:-Window-Rules
 
-// rounded corners
 window-rule {
+    opacity 0.8
     geometry-corner-radius 12
     clip-to-geometry true
+    background-effect {
+        blur true
+    }    
 }
 
 window-rule {
     match app-id="firefox"
     open-maximized true
+    opacity 1.0
 }
 
 // Open the Firefox picture-in-picture player as floating by default.
@@ -294,7 +304,7 @@ binds {
     Mod+Equal hotkey-overlay-title="Increase window height" { set-window-height "+1%"; }
 
     // Move the focused window between the floating and the tiling layout.
-    Mod+T       { toggle-window-floating; }
+    Mod+S       { toggle-window-floating; }
 
     Mod+P { screenshot; }
     Mod+Alt+P hotkey-overlay-title="Screenshot: screen" { screenshot-screen; }

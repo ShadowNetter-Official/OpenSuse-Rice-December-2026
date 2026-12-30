@@ -1,0 +1,38 @@
+made background blur and transparent
+installed pipes.sh to bin
+installed tty-clock from source
+added rosepine theme
+set firefox widget.use-xdg-desktop-portal.file-picker to 0 in about:config
+xdg-mime default nemo.desktop inode/directory
+
+---
+set ShowDelay=0 in /etc/plymouth/plymouthd.conf
+installed evangelion plymouth theme to /usr/share/plymouth/themes/ then ran: sudo plymouth-set-default-theme -R evangelion-ui
+fixed waybar icon colors
+added niri columns to waybar
+installed nerd font helper to ~/bin
+custom script to get number of columns in niri in ~/bin
+installed unimatrix from source to ~/bin
+fixed niri <v26.2 binds
+echo "127.0.1.1 linux" | sudo tee -a /etc/hosts
+installed Colloid-dark-cursors to /usr/share/icons
+sudo hostnamectl set-hostname linux
+updated configs: kitty, matuwall, theme_changer, dunst, niri, .bashrc, helix, waybar
+installed matuwall from source
+installed fonts: Iosevka Nerd Font, JetBrainsMono Nerd Font with font-manager
+installed grub theme
+installed dmenu-wayland from source
+installed j4-dmenu-desktop from source
+installed batsignal from source
+updated waybar to match new resolution
+fixed niri resolution and display
+set dns to 1.1.1.1 and 1.0.0.1 in /etc/resolv.conf
+configure ly
+enabled ly
+installed ly with zig
+create dir ~/.mpd
+systemctl --user enable mpd.service
+copied .bash* and .profile to ~/
+copied config folders to ~/.config
+copied wallpaper and bin to ~/
+install zypper pkgs
