@@ -151,9 +151,14 @@ animations {
 // Niri config Window Rules: https://niri-wm.github.io/niri/Configuration:-Window-Rules
 
 window-rule {
-    opacity 0.8
+    opacity 1.0
     geometry-corner-radius 12
     clip-to-geometry true
+}
+
+window-rule {
+    match app-id="kitty"
+    opacity 0.8
     background-effect {
         blur true
     }    

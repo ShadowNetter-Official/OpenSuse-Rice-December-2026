@@ -5,6 +5,17 @@ echo "--- Starting ---"
 echo "- installing packages with zypper"
 sudo zypper refresh
 sudo zypper update
+sudo tee -a /etc/zypp/repos.d/vscodium.repo << 'EOF'
+[gitlab.com_paulcarroty_vscodium_repo]
+name=gitlab.com_paulcarroty_vscodium_repo
+baseurl=https://paulcarroty.gitlab.io/vscodium-deb-rpm-repo/rpms/
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://gitlab.com/paulcarroty/vscodium-deb-rpm-repo/raw/master/pub.gpg
+metadata_expire=1h
+EOF
+sudo zypper refresh
 xargs -a zypper_packages -d '\n' sudo zypper install -y
 echo "done"
 
@@ -51,6 +62,10 @@ sudo cp ../dns/resolv.conf /etc/resolv.conf
 echo "done"
 
 echo
+
+echo "- installing fonts"
+font-manager -i ../fonts/*
+echo "done"
 
 echo "- copying wallpapers"
 cp -r ../wallpapers $HOME/wallpapers
@@ -137,8 +152,6 @@ echo
 
 echo "things you should adjust:"
 echo
-echo "install fonts with font-manager -i <font>"
-echo "missing fonts: JetBrainsMono Nerd Font; Iosevka Nerd Font"
 echo "battery: batsignal, niri, waybar, ly"
 echo "font size: kitty, dunst, dmenu, waybar"
 echo "network interface: waybar"

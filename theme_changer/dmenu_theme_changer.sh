@@ -16,6 +16,8 @@ else
   cp "$theme_changer_path"/themes/"$theme"/dmenu.sh "$theme_changer_path"/dmenu/dmenu.sh
   cp "$theme_changer_path"/themes/"$theme"/niri.kdl $HOME/.config/niri/colors.kdl
   cp "$theme_changer_path"/themes/"$theme"/dunstrc $HOME/.config/dunst/dunstrc
+  pkill dunst
+  nohup dunst > /dev/null 2>&1 &
 fi
 
 echo "$theme" > "$theme_changer_path"/current_theme

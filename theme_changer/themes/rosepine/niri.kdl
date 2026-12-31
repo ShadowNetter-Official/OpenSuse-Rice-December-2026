@@ -1,3 +1,7 @@
+overview {
+  backdrop-color "#1f1d2e"
+}
+
 layout {
   focus-ring {
     active-color "#ebbcba"
